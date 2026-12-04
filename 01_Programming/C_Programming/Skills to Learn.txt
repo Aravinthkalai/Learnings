@@ -1,0 +1,301 @@
+Topics to Learn 
+=================
+Linker script check STM32 cube IDE
+map file chec STM32 cube IDE
+ARM Cortex
+FSM
+NVIDIA Jetson
+RISC-V
+cmake
+Linux Kernel
+yocto
+Build root
+Debugging using JTAG or SWD
+Device Drivers
+IAR Embedded Workbench
+TinyCC
+RISC-V GCC
+VisualDSP++
+Segger Embedded Studio
+OCD (On-Chip Debugging)
+ICE (In-Circuit Emulator)
+GDB
+FreeRTOS
+ThreadX
+QNX
+VxWorks
+Simulink
+Embedded coder
+TargetLink
+BLE 
+zigbee
+Z-wave
+NFC
+Wi-Fi
+loRA
+NB-IoT
+Sigfox
+HTTP
+LTE-M
+Mod Bus
+Ethernet
+CAN, CAN - FD, GitLab CI/CD, Docker
+
+
+
+1.	Expertise in Linux kernel internals, device drivers (V4L2, clocks, MMU), and ARM (v8/v9) architecture
+2.	Expert-level C programming with proficiency in C++, Python, and shell scripting
+3.	Hands-on experience with camera drivers, imaging pipelines (3A, HDR), MIPI-CSI, and video codecs (H.264/H.265)
+4.	Deep understanding of Linux security features like SELinux, secure boot, kernel mitigations, and vulnerability analysis tools
+5.	Experience with RTOS environments (FreeRTOS, QNX) and developing/debugging low-level firmware including DSP integration
+
+
+
+Linux:
+======
+1. Linux commands
+2. Shell scripting
+3. Build systems (Make/CMake/Meson)
+4. Cross-compilation
+5. Rust programming (optional)
+6. Bootloader
+7. BSP
+8. Device Tree
+9. Linux HAL (SPI/I2C/UART/GPIO)
+10. Linux device drivers
+11. Linux kernel programming
+12. Kernel memory
+13. Real-Time Linux (PREEMPT_RT)
+14. Debugging tools
+15. Yocto
+16. Secure OS & partitioning
+17. Containerization (Docker/Podman)
+18. Virtualization
+19. Wireless/Radio software
+20. Low-level GPU programming
+21. NixOS (optional)
+
+
+
+
+Linux Learning Order
+=====================
+
+Phase 1: Foundations (System & OS Concepts)
+--------------------------------------------------
+
+Start here to build strong Linux and embedded fundamentals.
+
+Basic Linux OS Concepts
+
+Processes, threads, scheduling
+
+Memory management, file system, IPC
+
+System calls, user-space vs kernel-space
+
+Shell Scripting & Command Line Mastery
+
+bash scripting, automation, awk/sed/grep, permissions
+
+Process monitoring (ps, top, htop, dmesg, journalctl)
+
+Version Control
+
+Git basics, branching, merging
+
+GitLab CI/CD pipelines for automated build/test
+
+⚙️ Phase 2: Build & Toolchain Ecosystem
+----------------------------------------------
+
+Focus on how embedded Linux systems are built.
+
+Cross Compilation
+
+Toolchains, GCC, sysroot, target architecture
+
+Build Systems
+
+CMake (for native builds)
+
+Buildroot basics
+
+Yocto Project (meta-layers, recipes, bitbake, SDK)
+
+Package Management
+
+rpm/deb/opkg concepts
+
+Containerization
+
+Docker basics and for embedded CI/CD integration
+
+🔩 Phase 3: Boot & System Bring-up
+---------------------------------------
+
+Learn how a Linux-based board boots and how to customize it.
+
+Bootloader
+
+U-Boot architecture, environment variables, device tree loading
+
+Boot flow: BootROM → Bootloader → Kernel → Init
+
+Kernel & Device Tree
+
+Linux kernel structure, configuration, build
+
+Writing and customizing Device Tree files
+
+On-Chip Debugging (OCD)
+
+JTAG Ozone GUI debugger, SWD, OpenOCD setup
+
+
+GDB and remote debugging
+
+🔧 Phase 4: Driver & OS Development
+-----------------------------------------------
+
+Deep dive into system-level programming.
+
+Device Drivers
+
+Character & block drivers, GPIO, I2C, SPI, UART
+
+Interrupt handling, memory-mapped I/O
+
+Kernel modules (loadable & built-in)
+
+Kernel Internals
+
+Scheduling, synchronization, memory allocation (kmalloc/slab)
+
+Procfs/sysfs/debugfs interfaces
+
+⏱️ Phase 5: RTOS & Real-Time Concepts
+-----------------------------------------
+
+For hybrid systems and non-Linux embedded development.
+
+FreeRTOS – basic tasks, queues, semaphores, timers
+
+ThreadX, QNX, VxWorks – concept-level comparison
+
+Real-Time Linux – PREEMPT_RT patches
+
+🧰 Phase 6: Embedded Model-Based Design
+----------------------------------------------
+
+Used heavily in automotive and industrial control systems.
+
+Simulink – model-based system design
+
+Embedded Coder – generate optimized C code
+
+TargetLink – auto-code generation for production ECUs
+
+📡 Phase 7: Communication Protocols & Connectivity
+---------------------------------------------------------
+
+Broaden your system-level integration knowledge.
+
+Wired Protocols
+
+Modbus, Ethernet, TCP/IP stack, HTTP
+
+Wireless Connectivity
+
+BLE, Zigbee, Z-Wave, NFC, Wi-Fi, LoRa, NB-IoT, Sigfox, LTE-M
+
+Basics of RF, power management, and integration in embedded systems
+
+🧩 Phase 8: Advanced Topics
+------------------------------------------
+
+Security
+
+Secure Boot, TPM, encryption basics
+
+Performance & Optimization
+
+Profiling tools (perf, ftrace, strace, valgrind)
+
+Systemd & Init Systems
+
+Service management and startup configuration
+
+Networking Tools
+
+ifconfig/iproute2, netcat, Wireshark, socket programming
+
+📘 Optional Add-ons (Depending on Career Focus)
+----------------------------------------------------
+
+Edge AI / ML integration (TensorFlow Lite, ONNX Runtime)
+
+OTA update frameworks (SWUpdate, Mender)
+
+CAN bus, LIN, automotive stack (if automotive focus)
+
+Power management and battery systems
+
+✅ Suggested Learning Order Summary
+--------------------------------------------
+
+OS Concepts → Shell → Git & CI/CD
+
+Build Systems (CMake → Buildroot → Yocto)
+
+Cross Compilation → Bootloader → Kernel → Drivers
+
+Debugging (OCD, GDB) → Device Tree
+
+FreeRTOS & RTOS Concepts
+
+Model-based design (Simulink, TargetLink)
+
+Communication Protocols (wired → wireless)
+
+Security, Systemd, Optimization
+
+
+
+Recommended Plan Based on Career Goal
+If your goal is Embedded Linux Engineer (Industry-standard)
+
+Learn only these phases:
+
+Phase 1
+
+Phase 2 (except RPM/DEB & Docker advanced)
+
+Phase 3
+
+Phase 4
+
+Phase 8 (optimization + systemd + security basics)
+
+⏳ Duration = 6–7 months
+
+If your goal is Firmware/RTOS Engineer
+
+Focus on:
+
+Phase 1
+
+Phase 5
+
+Phase 7
+
+Some parts of Phase 4
+
+⏳ Duration = 3–4 months
+
+If your goal is Embedded Architect (full stack)
+
+Learn everything
+⏳ 11–14 months
+
+
