@@ -1,0 +1,5 @@
+Complie commmand
+gcc 1.hello.c -o 1.hello
+ 
+Run Command
+gcc 1.hello.c -o 1.hello

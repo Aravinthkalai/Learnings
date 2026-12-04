@@ -1,0 +1,26 @@
+# Temporary Office files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+*.map
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store
