@@ -1,0 +1,5 @@
+../Core/Src/main.c:67:5:main	2
+../Core/Src/main.c:131:6:SystemClock_Config	4
+../Core/Src/main.c:181:13:MX_GPIO_Init	1
+../Core/Src/main.c:206:6:UART_Printf	2
+../Core/Src/main.c:225:6:Error_Handler	1
