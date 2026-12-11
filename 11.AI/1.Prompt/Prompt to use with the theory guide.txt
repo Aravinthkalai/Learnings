@@ -1,0 +1,20 @@
+Use the attached AI_Workflow_Theory_Notes.md as the working guide for this project. I want one final Word document from my theory material.
+
+Start with Phase 1 only. Review the folder structure and any files I share. Tell me what material you can read, what is missing, and what I should send first. Then propose the chapter and section order, a simple visual style, and the steps to build, review, and merge the notes.
+
+Wait for my approval before writing the full notes. After approval, show me a small Word sample first. Use simple Indian English and short explanations. If you cannot create the Word file directly, give me Windows CMD commands to create it on my PC without editing scripts by hand.
+
+Subject:
+[Enter the subject]
+
+Who will read it:
+[For example: beginner, exam revision, or work reference]
+
+My folder structure:
+[Paste the folder tree]
+
+Preferred order or syllabus:
+[Paste it, or write “Suggest an order”]
+
+Reference or approved style:
+[Attach a sample, or write “Use the guide defaults”]

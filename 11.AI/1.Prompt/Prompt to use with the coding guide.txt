@@ -1,0 +1,17 @@
+Use the attached AI_Workflow_Coding_Notes.md as the working guide for this project. I want one final Word document from my coding material.
+
+Start with Phase 1 only. Review the folder structure below and any attachments you can actually read. If you need more information, give me a safe Windows CMD command to list or bundle the files. Then propose up to three chapters, the order, what I need to share, and how we will build, review, and merge the Word files.
+
+Do not start generating chapters until I approve the plan. After approval, give me a small Word sample first. For later changes, give me commands I can run without editing scripts by hand.
+
+Project name:
+[Enter the name]
+
+My folder structure:
+[Paste the folder tree]
+
+Reference or approved style:
+[Attach a sample DOCX, PDF, screenshot, or Python generator, or write “Use the guide defaults”]
+
+Special requirements:
+[Enter any rules, or write “None”]
